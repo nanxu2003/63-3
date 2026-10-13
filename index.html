@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANTO LOGISTICS NETWORK LIMITED | 捍衛權益 盡責盡心</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1e3a5f',      // 深藏藍
+                            deep: '#152b47',
+                            primary: '#2c5282',
+                            accent: '#cbb26a',     // 典藏金
+                            cream: '#faf7f2',      // 米白
+                            line: '#e5e0d6'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-serif { font-family: 'Noto Serif TC', serif; }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(203, 178, 106, 0.3);
+            box-shadow: 0 4px 20px rgba(30, 58, 95, 0.08);
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(21, 43, 71, 0.82), rgba(21, 43, 71, 0.6)), url('https://picsum.photos/id/52/1920/1080');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(30, 58, 95, 0.2);
+        }
+
+        .lawyer-card img { transition: transform 0.6s ease; }
+        .lawyer-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-brand-cream text-slate-700 antialiased overflow-x-hidden">
+
+    <!-- 頂部公告 -->
+    <div class="bg-brand-deep text-brand-accent text-xs py-2 px-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <span><i class="fas fa-scale-balanced mr-2"></i>ANTO LOGISTICS NETWORK LIMITED 恭賀三位合夥人獲《香港律師》雜誌評為「2026 年度傑出律師」。</span>
+            <span class="hidden md:block">法律諮詢熱線：55992556</span>
+        </div>
+    </div>
+
+    <!-- 導航 -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-5 top-8">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-brand-dark to-brand-primary rounded-lg flex items-center justify-center text-brand-accent text-xl shadow-lg">
+                    <i class="fas fa-scale-balanced"></i>
+                </div>
+                <div class="text-brand-dark">
+                    <h1 class="font-serif font-bold text-lg leading-tight">ANTO LOGISTICS NETWORK</h1>
+                    <p class="text-[10px] tracking-[0.3em] text-brand-primary uppercase">Solicitors &amp; Notaries</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex space-x-8 text-brand-dark text-sm font-medium">
+                <a href="#home" class="hover:text-brand-primary transition">首頁</a>
+                <a href="#about" class="hover:text-brand-primary transition">律師行簡介</a>
+                <a href="#services" class="hover:text-brand-primary transition">服務領域</a>
+                <a href="#lawyers" class="hover:text-brand-primary transition">律師團隊</a>
+                <a href="#process" class="hover:text-brand-primary transition">委託流程</a>
+                <a href="#contact" class="hover:text-brand-primary transition">聯絡我們</a>
+            </div>
+
+            <a href="#contact" class="hidden md:inline-block px-6 py-2.5 border-2 border-brand-dark text-brand-dark font-bold rounded-full hover:bg-brand-dark hover:text-white transition duration-300 text-sm">
+                預約法律諮詢
+            </a>
+
+            <button class="md:hidden text-brand-dark text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero-bg h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/25"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center text-white mt-16">
+            <span class="inline-block py-1 px-4 border border-brand-accent/60 rounded-full text-brand-accent text-sm mb-6 tracking-[0.3em] reveal">JUSTICE · INTEGRITY · SINCE 1998</span>
+            <h2 class="font-serif text-5xl md:text-7xl font-black mb-6 leading-tight reveal" style="transition-delay: 100ms;">
+                法律之前，<br><span class="text-brand-accent">人人平等。</span>
+            </h2>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto reveal" style="transition-delay: 200ms;">
+                ANTO LOGISTICS NETWORK LIMITED 自 1998 年成立以來，以專業、誠信與同理心，為客戶解決商業及個人法律事務，捍衛您的合法權益。
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center reveal" style="transition-delay: 300ms;">
+                <a href="#services" class="px-8 py-4 bg-brand-accent text-brand-deep font-bold rounded-lg hover:bg-amber-500 transition shadow-lg shadow-amber-500/30">
+                    了解服務領域 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-lg font-bold hover:bg-white/20 transition">
+                    預約諮詢
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- 數據統計 -->
+    <section class="py-10 bg-white relative -mt-10 z-20 shadow-xl rounded-t-3xl mx-4 md:mx-10">
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-gray-100">
+            <div class="reveal">
+                <div class="font-serif text-4xl font-bold text-brand-dark mb-2 counter" data-target="28">0</div>
+                <div class="text-gray-500 text-sm">年執業經驗</div>
+            </div>
+            <div class="reveal" style="transition-delay: 100ms;">
+                <div class="font-serif text-4xl font-bold text-brand-accent mb-2 counter" data-target="5000">0</div>
+                <div class="text-gray-500 text-sm">宗處理案件 (+)</div>
+            </div>
+            <div class="reveal" style="transition-delay: 200ms;">
+                <div class="font-serif text-4xl font-bold text-brand-dark mb-2 counter" data-target="40">0</div>
+                <div class="text-gray-500 text-sm">位專業律師 (+)</div>
+            </div>
+            <div class="reveal" style="transition-delay: 300ms;">
+                <div class="font-serif text-4xl font-bold text-brand-accent mb-2 counter" data-target="92">0</div>
+                <div class="text-gray-500 text-sm">勝訴及和解率 (%)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 律師行簡介 -->
+    <section id="about" class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative reveal">
+                    <img src="https://picsum.photos/id/246/800/600" alt="律師事務所" class="rounded-2xl shadow-2xl z-10 relative">
+                    <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-brand-accent/15 rounded-full z-0 blur-3xl"></div>
+                    <div class="absolute -top-10 -left-10 w-48 h-48 bg-brand-primary/10 rounded-full z-0 blur-3xl"></div>
+                    <div class="absolute bottom-6 left-6 bg-brand-deep text-white px-6 py-4 rounded-xl shadow-xl">
+                        <p class="font-serif text-2xl font-bold text-brand-accent">1998</p>
+                        <p class="text-xs text-gray-300">扎根香港 廿載耕耘</p>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 reveal">
+                    <h3 class="text-brand-primary font-bold tracking-[0.3em] uppercase mb-3">關於ANTO LOGISTICS NETWORK LIMITED</h3>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mb-6 leading-snug">以專業守護公義，<br>以誠信贏取信任</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        ANTO LOGISTICS NETWORK LIMITED，總部位於香港，是一家具規模的律師事務所，獲香港律師會認可，提供訴訟、商業及家事等全方位法律服務。
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        我們的團隊由前檢控官、跨國律師行合夥人及註冊海外律師組成，擅長處理跨司法管轄區事務，為客戶提供最全面、最專業的法律意見。
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center"><i class="fas fa-gavel text-brand-accent mr-3"></i> 香港律師會認可律師行</li>
+                        <li class="flex items-center"><i class="fas fa-gavel text-brand-accent mr-3"></i> 多國語言服務（粵語、英語、普通話）</li>
+                        <li class="flex items-center"><i class="fas fa-gavel text-brand-accent mr-3"></i> 提供中國委託公證及國際公證服務</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務領域 -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-primary font-bold tracking-[0.3em]">PRACTICE AREAS</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mt-3 mb-4">專業服務領域</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">不論個人抑或企業，我們皆全力以赴。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-hover p-8 bg-brand-cream rounded-2xl border border-brand-line transition-all duration-300 reveal">
+                    <div class="w-14 h-14 bg-white text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">商業及公司法務</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                        公司成立、合併收購、股權轉讓及商業合同草擬審閱，為企業保駕護航。
+                    </p>
+                    <a href="#contact" class="text-brand-primary text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <div class="card-hover p-8 bg-brand-cream rounded-2xl border border-brand-line transition-all duration-300 reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-white text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">民事及商業訴訟</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                        合約糾紛、債務追討及侵權索償，於各級法院及仲裁機構代表客戶出庭。
+                    </p>
+                    <a href="#contact" class="text-brand-primary text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <div class="card-hover p-8 bg-brand-cream rounded-2xl border border-brand-line transition-all duration-300 reveal" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-white text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-house"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">物業及房地產</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                        一手樓盤、二手買賣、租約及按揭文件處理，交易流程全程把關。
+                    </p>
+                    <a href="#contact" class="text-brand-primary text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <div class="card-hover p-8 bg-brand-cream rounded-2xl border border-brand-line transition-all duration-300 reveal">
+                    <div class="w-14 h-14 bg-white text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">家事及婚姻法律</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                        離婚、子女撫養權、贍養費及財產分割，以溫和方式為您化解家事紛爭。
+                    </p>
+                    <a href="#contact" class="text-brand-primary text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <div class="card-hover p-8 bg-brand-cream rounded-2xl border border-brand-line transition-all duration-300 reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-white text-brand-primary rounded-xl flex items-center justify-center text-2xl mb-6 shadow-sm">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">知識產權</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                        商標註冊、版權保護及專利申請，守護您的無形資產與創作成果。
+                    </p>
+                    <a href="#contact" class="text-brand-primary text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <div class="card-hover p-8 bg-brand-dark rounded-2xl transition-all duration-300 reveal text-white" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-brand-accent/20 text-brand-accent rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">遺囑與信託</h3>
+                    <p class="text-gray-200 text-sm leading-relaxed mb-4">
+                        遺囑訂立、遺產承辦及家族信託安排，妥善規劃，讓家人後顧無憂。
+                    </p>
+                    <a href="#contact" class="text-brand-accent text-sm font-semibold hover:underline">了解更多 &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 律師團隊 -->
+    <section id="lawyers" class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-primary font-bold tracking-[0.3em]">OUR LAWYERS</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mt-3 mb-4">合夥人及律師團隊</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">資歷深厚，專注各自領域，為您提供精準法律意見。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="lawyer-card card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-brand-line reveal">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://picsum.photos/id/1027/600/400" alt="律師" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-serif text-lg font-bold text-brand-dark">陳大文 資深合夥人</h3>
+                        <p class="text-brand-primary text-sm mb-3">香港大學法學士 · 商業訴訟</p>
+                        <p class="text-gray-500 text-xs">執業逾 25 年，曾任職跨國律師行亞太區訴訟主管，處理逾百宗億元級案件。</p>
+                    </div>
+                </div>
+
+                <div class="lawyer-card card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-brand-line reveal" style="transition-delay: 100ms;">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://picsum.photos/id/1050/600/400" alt="律師" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-serif text-lg font-bold text-brand-dark">李美玲 合夥人</h3>
+                        <p class="text-brand-primary text-sm mb-3">英國倫敦大學法學碩士 · 家事法律</p>
+                        <p class="text-gray-500 text-xs">前家事法庭檢控官，擅長處理複雜跨境撫養權及財產分割個案。</p>
+                    </div>
+                </div>
+
+                <div class="lawyer-card card-hover bg-white rounded-2xl overflow-hidden shadow-md border border-brand-line reveal" style="transition-delay: 200ms;">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://picsum.photos/id/1048/600/400" alt="律師" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="font-serif text-lg font-bold text-brand-dark">黃浩然 合夥人</h3>
+                        <p class="text-brand-primary text-sm mb-3">澳洲墨爾本大學法學博士 · 知識產權</p>
+                        <p class="text-gray-500 text-xs">註冊商標代理人，曾代表本港知名品牌於國際仲裁中勝訴。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 委託流程 -->
+    <section id="process" class="py-20 bg-brand-deep text-white relative overflow-hidden">
+        <img src="https://picsum.photos/id/52/1920/1080" class="absolute inset-0 w-full h-full object-cover opacity-10" alt="bg">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-accent font-bold tracking-[0.3em]">OUR PROCESS</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mt-3 mb-4">委託流程</h2>
+                <p class="text-gray-200 max-w-xl mx-auto">清晰透明，讓您全程安心。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+                <div class="hidden md:block absolute top-12 left-[8%] right-[8%] h-0.5 bg-white/10"></div>
+
+                <div class="text-center reveal">
+                    <div class="w-24 h-24 bg-white/5 mx-auto rounded-full flex items-center justify-center border-4 border-brand-accent mb-6">
+                        <i class="fas fa-comments text-3xl text-brand-accent"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">1. 初步諮詢</h4>
+                    <p class="text-gray-200 text-sm px-4">了解案情，提供初步法律意見及費用預算。</p>
+                </div>
+
+                <div class="text-center reveal" style="transition-delay: 100ms;">
+                    <div class="w-24 h-24 bg-white/5 mx-auto rounded-full flex items-center justify-center border-4 border-brand-accent mb-6">
+                        <i class="fas fa-file-signature text-3xl text-brand-accent"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">2. 委託協議</h4>
+                    <p class="text-gray-200 text-sm px-4">簽署委託協議，列明收費及服務範圍。</p>
+                </div>
+
+                <div class="text-center reveal" style="transition-delay: 200ms;">
+                    <div class="w-24 h-24 bg-white/5 mx-auto rounded-full flex items-center justify-center border-4 border-brand-accent mb-6">
+                        <i class="fas fa-magnifying-glass text-3xl text-brand-accent"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">3. 案情研究</h4>
+                    <p class="text-gray-200 text-sm px-4">全面蒐證、法律研究及風險評估。</p>
+                </div>
+
+                <div class="text-center reveal" style="transition-delay: 300ms;">
+                    <div class="w-24 h-24 bg-white/5 mx-auto rounded-full flex items-center justify-center border-4 border-brand-accent mb-6">
+                        <i class="fas fa-gavel text-3xl text-brand-accent"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">4. 處理案件</h4>
+                    <p class="text-gray-200 text-sm px-4">按策略推進，定期向您匯報進度。</p>
+                </div>
+
+                <div class="text-center reveal" style="transition-delay: 400ms;">
+                    <div class="w-24 h-24 bg-brand-accent mx-auto rounded-full flex items-center justify-center border-4 border-brand-accent mb-6">
+                        <i class="fas fa-flag-checkered text-3xl text-brand-deep"></i>
+                    </div>
+                    <h4 class="font-bold text-lg mb-2">5. 結案跟進</h4>
+                    <p class="text-gray-200 text-sm px-4">結案報告及後續法律支援建議。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客戶心聲 -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-primary font-bold tracking-[0.3em]">TESTIMONIALS</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mt-3 mb-4">客戶的信任與肯定</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">每一個委託，我們都全力以赴。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-brand-cream rounded-2xl shadow-lg p-8 reveal">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-brand-dark to-brand-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">陳</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">陳先生</h4>
+                            <p class="text-brand-primary text-sm">企業客戶</p>
+                        </div>
+                    </div>
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        商業訴訟最終勝訴，律師團隊對證據的把握非常專業，全程溝通透明，令人安心。
+                    </p>
+                </div>
+
+                <div class="bg-brand-cream rounded-2xl shadow-lg p-8 reveal" style="transition-delay: 100ms;">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-brand-dark to-brand-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">李</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">李太太</h4>
+                            <p class="text-brand-primary text-sm">家事法律客戶</p>
+                        </div>
+                    </div>
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        離婚事宜處理得非常細心，處處以子女福祉為先，讓我感受到法律背後的人情味。
+                    </p>
+                </div>
+
+                <div class="bg-brand-cream rounded-2xl shadow-lg p-8 reveal" style="transition-delay: 200ms;">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-brand-dark to-brand-accent rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0">王</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">王先生</h4>
+                            <p class="text-brand-primary text-sm">物業買賣客戶</p>
+                        </div>
+                    </div>
+                    <div class="text-amber-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        買樓程序由查冊到成交全程跟進，每個細節都解釋清楚，交易順利完成。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 增值法律服務 -->
+    <section id="legal" class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-primary font-bold tracking-[0.3em]">LEGAL SERVICES</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-brand-dark mt-3 mb-4">增值法律服務</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">一站式法律支援，助您跨越每個難關。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl border border-brand-line p-6 text-center reveal">
+                    <div class="w-12 h-12 bg-white text-brand-primary rounded-xl flex items-center justify-center text-xl mx-auto mb-4 shadow-sm">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h4 class="font-bold mb-2 text-gray-800">中國委託公證</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">辦理在內地使用的法律文件公證，委託公證人服務一站辦妥。</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-brand-line p-6 text-center reveal" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-white text-brand-primary rounded-xl flex items-center justify-center text-xl mx-auto mb-4 shadow-sm">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4 class="font-bold mb-2 text-gray-800">國際公證服務</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">海外文件認證及海牙公約加簽，助您順利處理跨境事務。</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-brand-line p-6 text-center reveal" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-white text-brand-primary rounded-xl flex items-center justify-center text-xl mx-auto mb-4 shadow-sm">
+                        <i class="fas fa-pen-to-square"></i>
+                    </div>
+                    <h4 class="font-bold mb-2 text-gray-800">律師見證服務</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">文件簽署、遺囑訂立及授權書見證，確保法律效力無懈可擊。</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-brand-line p-6 text-center reveal" style="transition-delay: 300ms;">
+                    <div class="w-12 h-12 bg-white text-brand-primary rounded-xl flex items-center justify-center text-xl mx-auto mb-4 shadow-sm">
+                        <i class="fas fa-chalkboard-user"></i>
+                    </div>
+                    <h4 class="font-bold mb-2 text-gray-800">企業法律講座</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">為企業度身舉辦勞資、合約及合規講座，提升團隊法律意識。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客戶評價 -->
+    <section class="py-14 bg-white border-b border-brand-line">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-500 text-sm mb-8">信賴我們的機構與客戶</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fas fa-building text-5xl hover:text-brand-primary transition"></i>
+                <i class="fas fa-landmark text-5xl hover:text-brand-primary transition"></i>
+                <i class="fas fa-ship text-5xl hover:text-brand-primary transition"></i>
+                <i class="fas fa-plane text-5xl hover:text-brand-primary transition"></i>
+                <i class="fas fa-hospital text-5xl hover:text-brand-primary transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="font-serif text-3xl font-bold text-center text-brand-dark mb-12 reveal">常見問題</h2>
+
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-lg shadow-sm reveal">
+                    <h4 class="font-bold text-lg mb-2 text-gray-800"><i class="far fa-question-circle text-brand-accent mr-2"></i> 首次法律諮詢收費嗎？</h4>
+                    <p class="text-gray-600">首次會面諮詢收費港幣 1,000 元（約 45 分鐘），如客戶決定委託本行處理案件，該費用可於律師費內扣除。個別領域另設免費初步評估。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm reveal">
+                    <h4 class="font-bold text-lg mb-2 text-gray-800"><i class="far fa-question-circle text-brand-accent mr-2"></i> 律師費用如何計算？</h4>
+                    <p class="text-gray-600">視乎案件複雜程度，一般按小時收費或定額收費（如物業買賣）。委託前我們會提供書面費用預算，絕無隱藏收費，詳情可電郵至 contact@antologisticsnet.bond。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm reveal">
+                    <h4 class="font-bold text-lg mb-2 text-gray-800"><i class="far fa-question-circle text-brand-accent mr-2"></i> 案件需要多久才能結案？</h4>
+                    <p class="text-gray-600">物業交易一般 1 至 3 個月；訴訟案件則視乎法院排期，通常 6 個月至 2 年不等。委託後主理律師會為您制定清晰的時間表及進度報告。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-brand-dark relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-accent/15 to-transparent"></div>
+        <div class="container mx-auto px-6 text-center relative z-10 text-white">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold mb-6">遇到法律問題？讓我們幫您</h2>
+            <p class="text-xl text-gray-100 mb-10">立即聯絡ANTO LOGISTICS NETWORK LIMITED，獲得專業、保密的法律意見。</p>
+            <a href="#contact" class="inline-block px-10 py-4 bg-brand-accent text-brand-deep font-bold rounded-full shadow-xl hover:bg-amber-500 transform hover:scale-105 transition duration-300">
+                預約法律諮詢
+            </a>
+        </div>
+    </section>
+
+    <!-- 頁腳 -->
+    <footer id="contact" class="bg-brand-deep text-gray-200 pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h3 class="font-serif text-white text-2xl font-bold mb-6">ANTO LOGISTICS NETWORK LIMITED</h3>
+                    <p class="mb-6 text-sm leading-relaxed">
+                        以法律守護公義，ANTO LOGISTICS NETWORK LIMITED 秉持「專業、誠信、盡責」的執業宗旨，服務香港社會逾四分之一世紀。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-brand-dark flex items-center justify-center hover:bg-brand-accent hover:text-brand-deep transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-brand-dark flex items-center justify-center hover:bg-brand-accent hover:text-brand-deep transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-brand-dark flex items-center justify-center hover:bg-brand-accent hover:text-brand-deep transition"><i class="fab fa-weixin"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">快速連結</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#home" class="hover:text-brand-accent transition">首頁</a></li>
+                        <li><a href="#about" class="hover:text-brand-accent transition">律師行簡介</a></li>
+                        <li><a href="#services" class="hover:text-brand-accent transition">服務領域</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition">法律新知</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition">加入我們</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">聯絡方式</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-brand-accent"></i>
+                            <span>Rm 1006 10/F HALESON BLDG 1 JUBILEE ST</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-brand-accent"></i>
+                            <a href="mailto:contact@antologisticsnet.bond" class="hover:text-white transition">contact@antologisticsnet.bond</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-brand-accent"></i>
+                            <a href="tel:55992556" class="hover:text-white transition text-lg font-bold">55992556</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-globe mr-3 text-brand-accent"></i>
+                            <span>antologisticsnet.bond</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">預約諮詢</h4>
+                    <form onsubmit="event.preventDefault(); alert('感謝您的預約，我們會盡快與您確認諮詢時間！');" class="space-y-3">
+                        <input type="text" placeholder="您的稱呼" class="w-full bg-brand-dark border border-white/10 rounded py-3 px-4 text-white focus:ring-2 focus:ring-brand-accent outline-none text-sm">
+                        <input type="text" placeholder="聯絡電話" class="w-full bg-brand-dark border border-white/10 rounded py-3 px-4 text-white focus:ring-2 focus:ring-brand-accent outline-none text-sm">
+                        <select class="w-full bg-brand-dark border border-white/10 rounded py-3 px-4 text-gray-300 focus:ring-2 focus:ring-brand-accent outline-none text-sm">
+                            <option>法律服務類型</option>
+                            <option>商業及公司法務</option>
+                            <option>民事訴訟</option>
+                            <option>物業及房地產</option>
+                            <option>家事及婚姻法律</option>
+                        </select>
+                        <button type="submit" class="w-full bg-brand-accent text-brand-deep font-bold py-3 rounded hover:bg-amber-500 transition">提交預約</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2026 ANTO LOGISTICS NETWORK LIMITED 版權所有</p>
+                <div class="mt-4 md:mt-0 space-x-6">
+                    <a href="#" class="hover:text-brand-accent">私隱政策</a>
+                    <a href="#" class="hover:text-brand-accent">免責聲明</a>
+                    <a href="#" class="hover:text-brand-accent">投訴程序</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" id="backToTop" class="fixed bottom-8 right-8 bg-brand-accent text-brand-deep w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-20 transition-all duration-300 z-40 hover:bg-amber-500">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('glass-nav', 'py-2');
+                navbar.classList.remove('py-5');
+                backToTop.classList.remove('translate-y-20');
+            } else {
+                navbar.classList.remove('glass-nav', 'py-2');
+                navbar.classList.add('py-5');
+                backToTop.classList.add('translate-y-20');
+            }
+        });
+
+        const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    if (entry.target.querySelector('.counter') && !entry.target.dataset.counted) {
+                        startCounters(entry.target);
+                        entry.target.dataset.counted = true;
+                    }
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        function startCounters(section) {
+            const counters = section.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 2000;
+                const step = target / (duration / 16);
+                let current = 0;
+                const updateCounter = () => {
+                    current += step;
+                    if (current < target) {
+                        counter.innerText = Math.ceil(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCounter();
+            });
+        }
+
+        document.querySelector('.fa-bars')?.parentElement?.addEventListener('click', () => {
+            alert('移動端菜單點擊 (此處可擴展側邊欄邏輯)');
+        });
+    </script>
+</body>
+</html>
